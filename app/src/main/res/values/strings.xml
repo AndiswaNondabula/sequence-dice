@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">SequenceDicePrac1</string>
+    <string name="rule_objective">"OBJECTIVE OF SEQUENCE DICE: Be the first player to create a sequence on the board "</string>
+    <string name="rule_players">"NUMBER OF PLAYERS: 2 – 4 players "</string>
+    <string name="rule_game_type">GAME TYPE: Dice Game</string>
+    <string name="rule_audience">AUDIENCE: Ages 7+</string>
+    <string name="rules_introduction">"Sequence Dice is a new approach to the classic Sequence game play.  Rather than cards, each player is rolling two dice in order to place chips on a board.  Just like in the classic game, players are trying to create a row of chips to build a sequence.  The first person or team to successfully build a sequence wins the game. "</string>
+    <string name="rules_contents">"The game comes with a gameboard, 2 six sided dice, and 60 marking chips.   \n\nThe board has thirty-six spaces with numbers 3 – 9.  The corners of the board can be claimed by rolling two 1’s, and the four center spaces are claimed by rolling two 6’s.   \n\nThere are three different colors of marking chips: red, blue, and green.  For a two and four player game, only two colors are used.  In a three player game, all three colors will be used. "</string>
+    <string name="rules_setup">"For a 2 or 3 player game, each player takes all the chips of a single color.  A 4 player game is played in partnerships.  Each team will use one color.  Also, in a team game, players should seat themselves alternating according to team.   \n\nPlace the game board in the center of the table, so it can be reached by all of the players. "</string>
+    <string name="rules_play">"To determine who goes first, each player rolls the dice.  The highest number rolled gets to go first.   \n\nOn a player’s turn, they roll both dice.  After adding up the total of both dice, the player may place a chip on a corresponding space with the same number.  If there is not a space available with that number, they do not get to place a chip. "</string>
+    <string name="rules_special_rolls">"When 10 is rolled, that player must remove one of their opponent’s chips from the board.  They cannot remove a chip from a 2 or a 12 space.  If there are no chips that can be removed from the board, that player’s turn ends. \n\nRolling an 11 is a wild roll.  The player can place a chip on any empty space on the board.  If all of the spaces are filled, the player may replace one of their opponent’s chips with their own. \n\nIf a 2 or a 12 is rolled, that player gets to claim one of those spaces, and they also get to take another turn.   \n\nPlay continues left. "</string>
+    <string name="rules">Game Rules</string>
+
+    <string name="rules_winning">"In a two player game, the first player to get five chips in a row wins.  In a 3 or 4 player game, the first player or team to get six chips in a row wins the game. "</string>
+</resources>

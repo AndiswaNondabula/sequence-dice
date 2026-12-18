@@ -1,0 +1,33 @@
+# Generated Android / Gradle / Java files
+.gradle/
+.kotlin/
+**/build/
+**/out/
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Machine-specific settings and editor state
+.idea/
+*.iml
+local.properties
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated packages, debug output and signing material
+*.apk
+*.aab
+*.class
+*.hprof
+*.log
+*.jks
+*.keystore
+keystore.properties
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Keep the Gradle wrapper, including gradle/wrapper/gradle-wrapper.jar.

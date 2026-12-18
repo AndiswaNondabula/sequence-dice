@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="@color/cream">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="GAME SETUP"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="30dp"
+        android:textColor="@color/darkGreen" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="How many players?"
+        android:textSize="20sp"
+        android:layout_marginBottom="20dp"
+        android:textColor="@color/darkGreen" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/twoPlayersButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2 PLAYERS"
+        android:layout_marginBottom="10dp"
+        android:textColor="@color/white"
+        android:background="@drawable/button_background"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/threePlayersButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3 PLAYERS"
+        android:layout_marginBottom="10dp"
+        android:textColor="@color/white"
+        android:background="@drawable/button_background"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/fourPlayersButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="4 PLAYERS (TEAMS)"
+        android:textColor="@color/white"
+        android:background="@drawable/button_background"/>
+
+</LinearLayout>

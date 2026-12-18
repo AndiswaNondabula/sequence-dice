@@ -1,0 +1,35 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+
+    <style name="Theme.SequenceDicePrac1" parent="Base.Theme.SequenceDicePrac1" />
+
+    <style name="Theme.App.Starting"
+        parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/white</item>
+
+        <!-- Logo displayed in the center -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_game_logo</item>
+
+        <!-- Switch to this theme after splash screen -->
+        <item name="postSplashScreenTheme">@style/Theme.SequenceDicePrac1</item>
+
+    </style>
+
+    <style name="Base.Theme.SequenceDicePrac1"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="android:statusBarColor">@color/darkGreen</item>
+
+        <!-- Makes the icons/text on the green bar white -->
+        <item name="android:windowLightStatusBar">false</item>
+
+        <item name="android:navigationBarColor">@color/darkGreen</item>
+
+    </style>
+
+    <style name="ToolbarTitle">
+        <item name="android:textSize">10sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+</resources>

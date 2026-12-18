@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:background="@color/darkGreen"
+            app:title="@string/rules"
+            app:titleCentered="true"
+            app:titleTextColor="@color/white" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+
+            <!-- QUICK INFORMATION -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/rule_objective"
+                android:textSize="17sp"
+                android:textColor="@android:color/black"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginBottom="12dp" />
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/rule_players"
+                android:textSize="17sp"
+                android:textColor="@android:color/black"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginBottom="12dp" />
+
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/rule_game_type"
+                android:textSize="17sp"
+                android:textColor="@android:color/black"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginBottom="12dp" />
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/rule_audience"
+                android:textSize="17sp"
+                android:textColor="@android:color/black"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginBottom="25dp" />
+
+
+            <!-- Divider -->
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/darkGreen"
+                android:layout_marginBottom="25dp" />
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="INTRODUCTION OF SEQUENCE DICE"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="@color/darkGreen"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/rules_introduction"
+                android:textSize="17sp"
+                android:textColor="@android:color/black"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginBottom="25dp" />
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CONTENTS"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="@color/darkGreen"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/rules_contents"
+                android:textSize="17sp"
+                android:textColor="@android:color/black"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginBottom="25dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="SETUP"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="@color/darkGreen"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/rules_setup"
+                android:textSize="17sp"
+                android:textColor="@android:color/black"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginBottom="25dp" />
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="THE PLAY"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="@color/darkGreen"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/rules_play"
+                android:textSize="17sp"
+                android:textColor="@android:color/black"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginBottom="25dp" />
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="SPECIAL ROLLS"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="@color/darkGreen"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/rules_special_rolls"
+                android:textSize="17sp"
+                android:textColor="@android:color/black"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginBottom="25dp" />
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="WINNING"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="@color/darkGreen"
+                android:layout_marginBottom="10dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/rules_winning"
+                android:textSize="17sp"
+                android:textColor="@android:color/black"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginBottom="30dp" />
+
+
+        </LinearLayout>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/watchVideoButton"
+            android:layout_marginBottom="24dp"
+            android:text="WATCH HOW TO PLAY"
+            android:textColor="@color/white"
+            android:background="@color/darkGreen"/>
+
+    </LinearLayout>
+
+</ScrollView>
